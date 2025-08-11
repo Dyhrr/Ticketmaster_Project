@@ -1,6 +1,6 @@
 # EventSwipe
 
-EventSwipe er en mobil-app under udvikling af Dyhr & James Software, designet til at gøre det nemt at opdage events i nærheden.
+EventSwipe er en mobil-app under udvikling af Nordic Appworks, designet til at gøre det nemt at opdage events i nærheden.
 
 ## Hvad vi bygger
 En enkel, intuitiv app hvor brugeren kan swipe “interesseret” eller “ikke interesseret” på events i deres område.  
